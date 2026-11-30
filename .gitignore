@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+~$*
+
+# not part of the project
+docs/
+
+# large intermediate files, recreated by Task 1 / Task 4
+outputs/01_preprocessing/*_timeseries.csv
+outputs/01_preprocessing/*_timeseries.csv.gz
+outputs/04_rul/rul_distribution_samples.csv
+
+# report: only the PDF is shared
+report/*.docx

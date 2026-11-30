@@ -1,0 +1,4 @@
+scenario,pack_eol_median,mean_cell_eol_median
+"S0 ideal (identical cells, uniform T)",14.456329152407617,14.456329152407623
+S1 + cell-to-cell variation,13.44694137159474,14.74100843014115
+S2 + temperature gradient,9.128380109889147,11.582298220506361

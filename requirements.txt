@@ -1,0 +1,12 @@
+# Python >= 3.10
+numpy>=1.23
+pandas>=1.5
+openpyxl>=3.0          # reading the cycler .xlsx exports
+scipy>=1.9
+scikit-learn>=1.2
+matplotlib>=3.6
+torch>=2.0             # LSTM (Task 2) / LSTM + Transformer (Task 4); optional, see README
+# notebook (optional)
+nbformat>=5.7
+nbconvert>=7.0
+ipykernel>=6.0

@@ -1,0 +1,5 @@
+level,n_cells,runtime_s,runtime_per_cell_cycle_us
+"L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",40,0.009183168411254883,1.1478960514068604
+"L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",320,0.011651754379272461,0.1820586621761322
+"L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",3200,0.037155866622924805,0.05805604159832001
+"L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",32000,0.2882378101348877,0.0450371578335762

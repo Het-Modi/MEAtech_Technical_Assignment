@@ -1,0 +1,28 @@
+
+LR1865SZ_cycles201214_002_4.xlsx: 202516 rows, cycles 1-101
+  Temperature(℃) missing in 100% of rows -> not used
+  duplicate rows removed: 818
+  time always increasing: True, largest gap: 4 s
+  Date_Time runs backwards 29 times -> Test_Time(s) is used as the clock
+  incomplete cycles (no charge or no discharge): [1, 101]
+  cycles with coulombic efficiency > 1: [2]
+      C-rate  Coulombic efficiency  Cycle duration (min)  Energy throughput (Wh)
+mean   2.003                 0.993                33.591                   7.074
+min    2.003                 0.989                21.350                   3.378
+max    2.003                 1.009                51.933                  12.643
+  saved outputs/01_preprocessing/LR1865SZ_cycles201214_002_4_cycle_summary.xlsx
+  saved LR1865SZ_cycles201214_002_4_cycles.csv and LR1865SZ_cycles201214_002_4_timeseries.csv.gz
+
+LR1865SZ_cycles201217_001_2.xlsx: 126648 rows, cycles 1-101
+  Temperature(℃) missing in 100% of rows -> not used
+  duplicate rows removed: 861
+  time always increasing: True, largest gap: 5 s
+  Date_Time runs backwards 25 times -> Test_Time(s) is used as the clock
+  incomplete cycles (no charge or no discharge): [1, 101]
+  cycles with coulombic efficiency > 1: [2]
+      C-rate  Coulombic efficiency  Cycle duration (min)  Energy throughput (Wh)
+mean   2.999                 0.991                20.794                   4.808
+min    2.998                 0.985                14.517                   1.995
+max    3.000                 1.005                35.133                  11.271
+  saved outputs/01_preprocessing/LR1865SZ_cycles201217_001_2_cycle_summary.xlsx
+  saved LR1865SZ_cycles201217_001_2_cycles.csv and LR1865SZ_cycles201217_001_2_timeseries.csv.gz

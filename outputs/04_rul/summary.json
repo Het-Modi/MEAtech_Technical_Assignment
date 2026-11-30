@@ -1,0 +1,176 @@
+{
+  "truth": [
+    {
+      "cell": "2C",
+      "tau": 0.8,
+      "threshold_Ah": 1.3496000000000001,
+      "eol_true": 23.26999999999999
+    },
+    {
+      "cell": "2C",
+      "tau": 0.7,
+      "threshold_Ah": 1.1809,
+      "eol_true": 31.373684210526317
+    },
+    {
+      "cell": "2C",
+      "tau": 0.6,
+      "threshold_Ah": 1.0122,
+      "eol_true": 40.16470588235294
+    },
+    {
+      "cell": "2C",
+      "tau": 0.5,
+      "threshold_Ah": 0.8435,
+      "eol_true": 50.83333333333333
+    },
+    {
+      "cell": "2C",
+      "tau": "80% nominal",
+      "threshold_Ah": 1.92,
+      "eol_true": 2.0
+    },
+    {
+      "cell": "3C",
+      "tau": 0.8,
+      "threshold_Ah": 1.2096,
+      "eol_true": 11.957142857142857
+    },
+    {
+      "cell": "3C",
+      "tau": 0.7,
+      "threshold_Ah": 1.0584,
+      "eol_true": 17.219047619047622
+    },
+    {
+      "cell": "3C",
+      "tau": 0.6,
+      "threshold_Ah": 0.9072,
+      "eol_true": 23.61666666666667
+    },
+    {
+      "cell": "3C",
+      "tau": 0.5,
+      "threshold_Ah": 0.756,
+      "eol_true": 31.666666666666668
+    },
+    {
+      "cell": "3C",
+      "tau": "80% nominal",
+      "threshold_Ah": 1.92,
+      "eol_true": 2.0
+    }
+  ],
+  "summary": [
+    {
+      "family": "(a) fade extrapolation",
+      "method": "Model-averaged extrapolation",
+      "n": 39,
+      "mae_eol_cycles": 6.212773208208417,
+      "median_rel_err_rul_pct": 23.183528726816178,
+      "alpha_lambda_acc": 0.4358974358974359,
+      "coverage_90pct": 0.6923076923076923,
+      "mae_eol_early": 10.924107732931494,
+      "alpha_acc_early": 0.3,
+      "mae_eol80": 1.8413261869160014
+    },
+    {
+      "family": "(a) fade extrapolation",
+      "method": "Exponential extrapolation",
+      "n": 39,
+      "mae_eol_cycles": 7.186631667456983,
+      "median_rel_err_rul_pct": 38.54205156216886,
+      "alpha_lambda_acc": 0.4358974358974359,
+      "coverage_90pct": 0.38461538461538464,
+      "mae_eol_early": 10.677996392568504,
+      "alpha_acc_early": 0.4,
+      "mae_eol80": 1.5249613854828592
+    },
+    {
+      "family": "(a) fade extrapolation",
+      "method": "Throughput semi-empirical",
+      "n": 39,
+      "mae_eol_cycles": 26.576414918780955,
+      "median_rel_err_rul_pct": 42.82533140714686,
+      "alpha_lambda_acc": 0.2564102564102564,
+      "coverage_90pct": 0.3076923076923077,
+      "mae_eol_early": 50.33906369028685,
+      "alpha_acc_early": 0.05,
+      "mae_eol80": 8.138702974393931
+    },
+    {
+      "family": "(b) feature-based ML",
+      "method": "Gradient boosting",
+      "n": 39,
+      "mae_eol_cycles": 2.004920032825791,
+      "median_rel_err_rul_pct": 9.806534475799573,
+      "alpha_lambda_acc": 0.717948717948718,
+      "coverage_90pct": 0.717948717948718,
+      "mae_eol_early": 3.2504252904587334,
+      "alpha_acc_early": 0.7,
+      "mae_eol80": 1.563006998635913
+    },
+    {
+      "family": "(b) feature-based ML",
+      "method": "GBR correction of exp. extrapolation",
+      "n": 39,
+      "mae_eol_cycles": 2.5542669859598246,
+      "median_rel_err_rul_pct": 15.867476563651111,
+      "alpha_lambda_acc": 0.6923076923076923,
+      "coverage_90pct": 0.7692307692307693,
+      "mae_eol_early": 4.072293727348075,
+      "alpha_acc_early": 0.65,
+      "mae_eol80": 0.9129850191812121
+    },
+    {
+      "family": "(b) feature-based ML",
+      "method": "Random forest",
+      "n": 39,
+      "mae_eol_cycles": 2.8095986779271773,
+      "median_rel_err_rul_pct": 13.69181657942885,
+      "alpha_lambda_acc": 0.6923076923076923,
+      "coverage_90pct": 0.8205128205128205,
+      "mae_eol_early": 4.58032532094975,
+      "alpha_acc_early": 0.65,
+      "mae_eol80": 1.4775435653749829
+    },
+    {
+      "family": "(b) feature-based ML",
+      "method": "Ridge regression",
+      "n": 39,
+      "mae_eol_cycles": 13.93509115845401,
+      "median_rel_err_rul_pct": 28.871922668921293,
+      "alpha_lambda_acc": 0.3076923076923077,
+      "coverage_90pct": 0.6410256410256411,
+      "mae_eol_early": 24.19123064649349,
+      "alpha_acc_early": 0.15,
+      "mae_eol80": 6.236182834730985
+    },
+    {
+      "family": "(c) sequence model",
+      "method": "LSTM",
+      "n": 39,
+      "mae_eol_cycles": 5.5323975720698355,
+      "median_rel_err_rul_pct": 32.13918433938434,
+      "alpha_lambda_acc": 0.3076923076923077,
+      "coverage_90pct": 0.15384615384615385,
+      "mae_eol_early": 9.113853792456661,
+      "alpha_acc_early": 0.1,
+      "mae_eol80": 2.2627062652171324
+    },
+    {
+      "family": "(c) sequence model",
+      "method": "Transformer",
+      "n": 39,
+      "mae_eol_cycles": 7.853234206956013,
+      "median_rel_err_rul_pct": 28.138495101862965,
+      "alpha_lambda_acc": 0.23076923076923078,
+      "coverage_90pct": 0.28205128205128205,
+      "mae_eol_early": 13.30543428180647,
+      "alpha_acc_early": 0.05,
+      "mae_eol80": 2.679184402276666
+    }
+  ],
+  "sequence_models_incomplete": false,
+  "runtime_s": 24.9
+}

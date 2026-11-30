@@ -1,0 +1,16 @@
+{
+  "q0_Ah": 1.8304078950398297,
+  "B": 0.002299386735195397,
+  "alpha": 0.4702058873716987,
+  "z": 0.9293940388257189,
+  "r0_mohm": 25.131023279949414,
+  "beta_R": 3.709874358306891e-05,
+  "alpha_R": 0.5517001924169324,
+  "z_R": 1.6057113786913755,
+  "resistance_fit_rmse_mohm": 0.5605406964702346,
+  "ea_capacity_J_mol": 30000.0,
+  "ea_resistance_J_mol": 20000.0,
+  "t_ref_C": 27.316075105480138,
+  "note": "capacity law: throughput power law with C-rate stress fitted on both cells; resistance law fitted on the 1-s DC resistance; activation energies are literature-typical assumptions (no temperature data)",
+  "aging_scale_application": 0.017881004089086674
+}

@@ -1,0 +1,214 @@
+{
+  "config_base": {
+    "n_modules": 8,
+    "groups_per_module": 10,
+    "parallel": 4,
+    "c_rate": 2.0,
+    "t_inlet_C": 25.0,
+    "dT_path_K": 0.0,
+    "dT_center_K": 0.0,
+    "t_noise_K": 0.0,
+    "r_th_K_per_W": 4.0,
+    "sigma_q0": 0.0,
+    "sigma_r0": 0.0,
+    "sigma_aging": 0.0,
+    "sigma_leak_pct": 0.0,
+    "balancing": "passive",
+    "passive_ah_per_cycle": 0.03,
+    "active_efficiency": 0.85,
+    "aging_scale": 0.017881004089086674,
+    "n_cycles": 1500,
+    "step_cycles": 1
+  },
+  "cell_model": {
+    "q0_Ah": 1.8304078950398297,
+    "B": 0.002299386735195397,
+    "alpha": 0.4702058873716987,
+    "z": 0.9293940388257189,
+    "r0_mohm": 25.131023279949414,
+    "beta_R": 3.709874358306891e-05,
+    "alpha_R": 0.5517001924169324,
+    "z_R": 1.6057113786913755,
+    "resistance_fit_rmse_mohm": 0.5605406964702346,
+    "ea_capacity_J_mol": 30000.0,
+    "ea_resistance_J_mol": 20000.0,
+    "t_ref_C": 27.316075105480138,
+    "note": "capacity law: throughput power law with C-rate stress fitted on both cells; resistance law fitted on the 1-s DC resistance; activation energies are literature-typical assumptions (no temperature data)",
+    "aging_scale_application": 0.017881004089086674
+  },
+  "scenarios": [
+    {
+      "scenario": "S0 ideal (identical cells, uniform T)",
+      "pack_eol_median": 999.9991510283078,
+      "pack_eol_p05": 999.9991510283078,
+      "pack_eol_p95": 999.9991510283078,
+      "mean_cell_eol_median": 999.9991510283078,
+      "weakest_cell_eol_median": 999.9991510283078,
+      "pack_vs_cell_eol_pct": 0.0,
+      "initial_pack_capacity_vs_ideal_pct": 0.0,
+      "pack_retention_at_cycle_500": 0.891723864247843,
+      "cell_retention_at_cycle_500": 0.891723864247843,
+      "max_temperature_spread_K": 0.0,
+      "max_current_share": 1.0,
+      "soc_spread_end_Ah": 0.0,
+      "balancing_loss_Wh_per_cycle": 0.0,
+      "runtime_s": 4.24
+    },
+    {
+      "scenario": "S1 + cell-to-cell variation",
+      "pack_eol_median": 878.0678308793572,
+      "pack_eol_p05": 837.3704694899667,
+      "pack_eol_p95": 909.827825662872,
+      "mean_cell_eol_median": 1021.5852734694136,
+      "weakest_cell_eol_median": 715.4483582685091,
+      "pack_vs_cell_eol_pct": -14.048503469774543,
+      "initial_pack_capacity_vs_ideal_pct": -1.1833359625034179,
+      "pack_retention_at_cycle_500": 0.886711689689949,
+      "cell_retention_at_cycle_500": 0.8931304288631264,
+      "max_temperature_spread_K": 1.922653530503716,
+      "max_current_share": 1.1453723811821555,
+      "soc_spread_end_Ah": 0.0,
+      "balancing_loss_Wh_per_cycle": 0.0,
+      "runtime_s": 4.28
+    },
+    {
+      "scenario": "S2 + temperature gradient",
+      "pack_eol_median": 584.567124985825,
+      "pack_eol_p05": 553.6123306819865,
+      "pack_eol_p95": 613.9259475013378,
+      "mean_cell_eol_median": 798.4293301295626,
+      "weakest_cell_eol_median": 485.67401277250497,
+      "pack_vs_cell_eol_pct": -26.785364348906594,
+      "initial_pack_capacity_vs_ideal_pct": -1.1833359625034179,
+      "pack_retention_at_cycle_500": 0.8345887480071124,
+      "cell_retention_at_cycle_500": 0.8655044492691593,
+      "max_temperature_spread_K": 13.465783182778738,
+      "max_current_share": 1.1460577367308242,
+      "soc_spread_end_Ah": 0.0,
+      "balancing_loss_Wh_per_cycle": 0.0,
+      "runtime_s": 4.25
+    },
+    {
+      "scenario": "S3 + self-discharge spread, passive balancing",
+      "pack_eol_median": 584.567124985825,
+      "pack_eol_p05": 553.6123306819865,
+      "pack_eol_p95": 613.9259475013378,
+      "mean_cell_eol_median": 798.4293301295626,
+      "weakest_cell_eol_median": 485.67401277250497,
+      "pack_vs_cell_eol_pct": -26.785364348906594,
+      "initial_pack_capacity_vs_ideal_pct": -1.1833359625034179,
+      "pack_retention_at_cycle_500": 0.8345887480071124,
+      "cell_retention_at_cycle_500": 0.8655044492691593,
+      "max_temperature_spread_K": 13.465783182778738,
+      "max_current_share": 1.1460577367308242,
+      "soc_spread_end_Ah": 0.0,
+      "balancing_loss_Wh_per_cycle": 1.5380682364793539,
+      "runtime_s": 4.27
+    },
+    {
+      "scenario": "S4 + self-discharge spread, no balancing",
+      "pack_eol_median": 115.33072145522223,
+      "pack_eol_p05": 95.24335954168656,
+      "pack_eol_p95": 136.49767325436207,
+      "mean_cell_eol_median": 1500.0,
+      "weakest_cell_eol_median": 1500.0,
+      "pack_vs_cell_eol_pct": -92.31128523631853,
+      "initial_pack_capacity_vs_ideal_pct": -1.1833359625034179,
+      "pack_retention_at_cycle_500": 0.18857427981672634,
+      "cell_retention_at_cycle_500": 0.9112865494273714,
+      "max_temperature_spread_K": 13.169464394626385,
+      "max_current_share": 1.1460577367308242,
+      "soc_spread_end_Ah": 15.832808121399518,
+      "balancing_loss_Wh_per_cycle": 0.0,
+      "runtime_s": 4.24
+    },
+    {
+      "scenario": "S5 + self-discharge spread, active balancing",
+      "pack_eol_median": 733.4062097241504,
+      "pack_eol_p05": 722.8965350699565,
+      "pack_eol_p95": 743.6292676788534,
+      "mean_cell_eol_median": 771.4474898249216,
+      "weakest_cell_eol_median": 475.03906755176763,
+      "pack_vs_cell_eol_pct": -4.931156119181179,
+      "initial_pack_capacity_vs_ideal_pct": -0.17797401372288135,
+      "pack_retention_at_cycle_500": 0.8580480050832953,
+      "cell_retention_at_cycle_500": 0.8627172926077489,
+      "max_temperature_spread_K": 13.538902044459679,
+      "max_current_share": 1.1460577367308242,
+      "soc_spread_end_Ah": 0.0,
+      "balancing_loss_Wh_per_cycle": 0.0,
+      "runtime_s": 4.24
+    }
+  ],
+  "fidelity": [
+    {
+      "level": "L1 Monte Carlo, step 1 cycle (reference)",
+      "runtime_s": 3.7239530086517334,
+      "pack_eol": 881.6293933984999,
+      "eol_error_cycles": 0.0,
+      "curve_rmse_pct": 0.0
+    },
+    {
+      "level": "L1 Monte Carlo, step 10 cycles",
+      "runtime_s": 0.4967517852783203,
+      "pack_eol": 885.497052976689,
+      "eol_error_cycles": 3.867659578189091,
+      "curve_rmse_pct": 0.10215229875855572
+    },
+    {
+      "level": "L1 Monte Carlo, step 50 cycles",
+      "runtime_s": 0.21197104454040527,
+      "pack_eol": 900.5415176719645,
+      "eol_error_cycles": 18.912124273464542,
+      "curve_rmse_pct": 0.5440168443529628
+    },
+    {
+      "level": "L1 Monte Carlo, step 100 cycles",
+      "runtime_s": 0.17247533798217773,
+      "pack_eol": 900.7344669530639,
+      "eol_error_cycles": 19.105073554564,
+      "curve_rmse_pct": 1.0996107019850894
+    },
+    {
+      "level": "L1 Monte Carlo, step 250 cycles",
+      "runtime_s": 0.17613887786865234,
+      "pack_eol": 1000.4527567133412,
+      "eol_error_cycles": 118.82336331484123,
+      "curve_rmse_pct": 2.763395538036795
+    },
+    {
+      "level": "L0 analytic order statistics",
+      "runtime_s": 0.07867956161499023,
+      "pack_eol": 866.6928876158282,
+      "eol_error_cycles": -14.936505782671702,
+      "curve_rmse_pct": 0.2731781715853473
+    }
+  ],
+  "scalability": [
+    {
+      "level": "L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",
+      "n_cells": 40,
+      "runtime_s": 0.009183168411254883,
+      "runtime_per_cell_cycle_us": 1.1478960514068604
+    },
+    {
+      "level": "L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",
+      "n_cells": 320,
+      "runtime_s": 0.011651754379272461,
+      "runtime_per_cell_cycle_us": 0.1820586621761322
+    },
+    {
+      "level": "L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",
+      "n_cells": 3200,
+      "runtime_s": 0.037155866622924805,
+      "runtime_per_cell_cycle_us": 0.05805604159832001
+    },
+    {
+      "level": "L1 Monte Carlo (1 pack, 200 cycles, step = 1 cycle)",
+      "n_cells": 32000,
+      "runtime_s": 0.2882378101348877,
+      "runtime_per_cell_cycle_us": 0.0450371578335762
+    }
+  ],
+  "runtime_s": 56.9
+}
